@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */}
+
+
+ul,
+ol {
+    list-style: none;
+
+
+}
+
+
+.container{
+    max-width: 1200px;
+    margin: 0  auto;
+}
+.btn {
+
+
+}
+
+.header {
+    background-color: #0A0A0A;
+    color: #717171;
+    font-size: 24px;
+    
+}
+
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 33px 0;
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.main__top {
+    margin-bottom: 87px;
+    background-color: #F5F5F7;
+    padding-top:71px ;
+    padding-bottom: 40px;
+
+}
+.main__top-inner {
+    text-align: center;
+
+}
+.main__top-title {
+    font-size: 64px;
+    text-transform: uppercase;
+    color: #490E84;
+    margin-bottom: 40px;
+   
+}
+.main__top-img {
+    margin-bottom: 25px
+
+
+}
+.main__top-button {
+    border-radius: 30px;
+    font-size: 24px;
+    font-weight: 700;
+    background-color: #490E84;
+    color: #fff;
+    border: none;
+    padding: 20px;
+    max-width: 350px;
+    width: 100%;
+    transition: 0.1s;
+}
+
+
+.main__top-button:hover{
+    background-color: #fff;
+    color: #490E84;
+    
+}
+
+.main__news {
+    margin-bottom: 150px;
+}
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color:#717171;
+    margin-bottom: 50px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.main__news-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main__news-inner-text {
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.main__news-inner-text-item {
+    font-size: 20px;
+    font-weight: 700;
+}
+.main__news-inner-img {
+}
+
+
+
+
+
+.main__choise {
+    margin-bottom: 150px;
+}
+.main__choise-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main__choise-inner-card{
+    text-align: center;
+}
+
+
+
+.main__choise-inner-card img  {
+    margin-bottom: 20px;
+}
+.main__choise-inner-card h4{
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.registration {
+}
+.registration__inner {
+    display: flex;
+    
+}
+.registration__inner-form {
+    background-color: #574B63;
+    max-width: 50%;
+    width: 100%;
+    padding: 93px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.registration__inner-form .title{
+    color: #fff;
+    margin-bottom: 72px;
+}
+
+.registration__inner-form-boxs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    color: #fff;
+}
+
+.input {
+    display: block;
+    width: 100%;
+    background-color:transparent ;
+    border: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #f5f5f5;
+    font-family: inherit;
+    color: #fff;
+} 
+
+
+
+.input::placeholder{
+    color: #FFFFFF ;
+    opacity: 50%;
+    
+}
+
+
+.registration__inner-btn {
+    border: none;
+    color: #490E84;
+    background-color: #fff;
+    padding: 16px;
+    font-weight: 700;
+   text-transform: uppercase; 
+   border-radius: 30px;
+   max-width: 240px;
+   width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+.footer {
+    background-color: #0A0A0A;
+    color: #717171;
+}
+
+.footer__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+    
+}
